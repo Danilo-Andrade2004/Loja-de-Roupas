@@ -19,20 +19,25 @@ func paginaInicial(w http.ResponseWriter, r *http.Request){
 			    <title>Loja de Roupas</title>
 
 				<style>
-					.botão-cadastro {
-						color: #FFD700;
+					.botaocadastro {
 						padding: 15px;
+						background-color: black;
+						text-align: center;
 						font-family: sans-serif;
-						font-color: black;
+					}
+
+					button {
+						border: 0px;
+						background-color: #FFD700;
 					}
 				</style>
 			</head>
 			<body>
 				<h3>cadastre-se:</h3>
 				<br>
-				<div class="botão-cadastro">
+				<div class="botaocadastro">
 					<a href="/cadastro">
-						<button type="submit">Enviar</button>
+						<button type="submit">Cadastro</button>
 					</a>
 				</div>
 			</body>
