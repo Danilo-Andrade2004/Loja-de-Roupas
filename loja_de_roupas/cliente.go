@@ -7,17 +7,17 @@ import (
 
 var nome string
 var email string
-var data_nascimento string
+var dataNascimento string
 
-func Rotas_cliente(){
-	http.HandleFunc("/cadastro", cadastro_cliente)
+func RotasCliente(){
+	http.HandleFunc("/cadastro", cadastroCliente)
 }
 
-func cadastro_cliente(w http.ResponseWriter, r *http.Request){
+func cadastroCliente(w http.ResponseWriter, r *http.Request){
 
 	nome = r.FormValue("nome")
 	email = r.FormValue("email")
-	data_nascimento = r.FormValue("data_nascimento")
+	dataNascimento = r.FormValue("dataNascimento")
 
 	if r.Method == "POST"{
 		fmt.Fprintf(w,`
@@ -57,8 +57,8 @@ func cadastro_cliente(w http.ResponseWriter, r *http.Request){
 						<label for="email" name="email">Email:</label>
 						<input type="text" id="email" name="email" placeholder="Insira o seu email">
 
-						<label for="data_nascimento" name="data-nascimento">Data de Nascimento:</label>
-						<input type="date" id="data_nascimento" name="data_nascimento">
+						<label for="dataNascimento" name="dataNascimento">Data de Nascimento:</label>
+						<input type="date" id="dataNascimento" name="dataNascimento">
 
 						<button type="submit">Enviar</button>
 					</form>
