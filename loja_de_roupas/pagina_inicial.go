@@ -26,6 +26,10 @@ func paginaInicial(w http.ResponseWriter, r *http.Request){
 						font-family: sans-serif;
 					}
 
+					h3 {
+						text-align: center;
+					}
+
 					button {
 						border: 0px;
 						background-color: #FFD700;
