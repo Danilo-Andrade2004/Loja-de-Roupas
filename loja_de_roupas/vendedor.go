@@ -5,13 +5,11 @@ import (
 	"net/http"
 )
 
-var nome string
-
 func RotasVendedor(){
-	
+	http.HandleFunc("/cadastro", cadastroCliente)
 }
 
-func cadastroVendedor(w http.ResponseWriter, r *http.Request){
+func paginaVendedor(w http.ResponseWriter, r *http.Request){
 	fmt.Fprint(w, `
 		<!DOCTYPE html>
 		<html lang="pt-br">
