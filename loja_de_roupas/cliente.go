@@ -5,10 +5,6 @@ import (
 	"net/http"
 )
 
-func RotasCliente(){
-	http.HandleFunc("/cadastro", cadastroCliente)
-}
-
 func cadastroCliente(w http.ResponseWriter, r *http.Request){
 
 	nome = r.FormValue("nome")
