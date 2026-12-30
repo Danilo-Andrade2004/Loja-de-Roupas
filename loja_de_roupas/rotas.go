@@ -6,6 +6,6 @@ import (
 
 func Rotas(){
 	http.HandleFunc("/pagina-inicial", paginaInicial)
-	http.HandleFunc("/cadastro", cadastroCliente)
+	http.HandleFunc("/cadastro", cadastro)
 	http.HandleFunc("/cadastrar-roupa", cadastrarRoupa)
 }
