@@ -10,6 +10,11 @@ func cadastrarRoupa(w http.ResponseWriter, r *http.Request){
 	categoria = r.FormValue("categoria")
 	foto = r.FormValue("foto")
 
+	if vendedorLogado == false {
+        fmt.Fprint(w, "Acesso permitido somente ao vendedor!")
+        return
+    }
+
 	if r.Method == "POST"{
 		fmt.Fprintf(w, `
 			<html>
@@ -34,7 +39,7 @@ func cadastrarRoupa(w http.ResponseWriter, r *http.Request){
 				<h3>Cadastre a roupa para a venda:</h3>
 				
 				<div class="formulario-roupa">
-					<form action="cadastrar-roupa" method="POST">
+					<form action="/cadastrar-roupa" method="POST">
 						<label for="preco" name="preco">Preço:</label>
 						<input type="number" step="0.01" id="preco" placeholder="Informe o preço:">
 						<label for="categoria" name="categoria">Categoria:</label>

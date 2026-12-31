@@ -7,3 +7,5 @@ var dataNascimento string
 var preco string
 var categoria string
 var foto string
+
+var vendedorLogado bool
